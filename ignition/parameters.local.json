@@ -1,0 +1,6 @@
+{
+    "FakeNewsModule": {
+        "voteFeeWei": "10000000000000000n",
+        "votingDuration": 120
+    }
+}
